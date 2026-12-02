@@ -1,0 +1,7 @@
+[default.extend-words]
+Adress = "Adress"
+Bulding = "Bulding"
+BuldingAverage = "BuldingAverage"
+
+[files]
+extend-exclude = ["tests/fixtures/**", "Cargo.lock"]

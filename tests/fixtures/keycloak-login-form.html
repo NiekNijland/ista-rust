@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html class="login-pf">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="robots" content="noindex, nofollow">
+
+            <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Log in met ista NL</title>
+    <link rel="icon" href="/resources/hfrus/login/portal_nl_KCv24/img/favicon.ico" />
+            <link href="/resources/hfrus/common/keycloak/vendor/patternfly-v3/css/patternfly.min.css" rel="stylesheet" />
+            <link href="/resources/hfrus/common/keycloak/vendor/patternfly-v3/css/patternfly-additions.min.css" rel="stylesheet" />
+            <link href="/resources/hfrus/common/keycloak/lib/pficon/pficon.css" rel="stylesheet" />
+            <link href="/resources/hfrus/login/portal_nl_KCv24/css/base.css?v=1.0.5" rel="stylesheet" />
+            <link href="/resources/hfrus/login/portal_nl_KCv24/css/app.css?v=1.0.5" rel="stylesheet" />
+            <link href="/resources/hfrus/login/portal_nl_KCv24/css/login.css?v=1.0.5" rel="stylesheet" />
+    <script language="javascript" src="/resources/hfrus/login/portal_nl_KCv24/js/login.js?v=1.0.5"></script>
+</head>
+
+<body class="">
+    <div class="top-bar">
+            <div class="pf-c-dropdown" id="kc-locale">
+                <div id="kc-locale-wrapper" class="kc-locale-wrapper">
+                    <span class="pf-c-form__label pf-c-form__label-text language">Language:</span> <img class="icon-world" />
+                    <div id="kc-locale-dropdown" class=" language-dropdown">
+                        <a href="#" id="kc-current-locale-link">Nederlands</a>
+                        <ul class="pf-c-dropdown__menu pf-m-align-right">
+                                <li class="">
+                                    <a class="pf-c-dropdown__menu-item" href="/realms/portal_nl/login-actions/authenticate?client_id=mijnista&amp;tab_id=TAB-ID-PLACEHOLDER&amp;client_data=CLIENT-DATA-PLACEHOLDER&amp;execution=EXECUTION-PLACEHOLDER&amp;kc_locale=en">Engels (English)</a>
+                                </li>
+                                <li class="">
+                                    <a class="pf-c-dropdown__menu-item" href="/realms/portal_nl/login-actions/authenticate?client_id=mijnista&amp;tab_id=TAB-ID-PLACEHOLDER&amp;client_data=CLIENT-DATA-PLACEHOLDER&amp;execution=EXECUTION-PLACEHOLDER&amp;kc_locale=nl">Nederlands</a>
+                                </li>
+                        </ul>
+                    </div>
+                </div>
+            </div><br />
+    </div>
+    <div class="login-pf-page">
+        <div class="card-pf">
+            <div id="kc-header" class="login-pf-page-header">
+                <div id="kc-header-wrapper" class=""><img class="login-ista-logo"></div>
+            </div>
+            <header class="login-pf-header">
+                    <h1 id="kc-page-title">        Inloggen met ista account
+
+</h1>
+            </header>
+            <div id="kc-content">
+                <div id="kc-content-wrapper">
+
+
+    <div id="kc-form">
+      <div id="kc-form-wrapper">
+            <form id="kc-form-login" onsubmit="login.disabled = true; return true;" action="https://login.ista.com/realms/portal_nl/login-actions/authenticate?session_code=SESSION-CODE-PLACEHOLDER&amp;execution=EXECUTION-PLACEHOLDER&amp;client_id=mijnista&amp;tab_id=TAB-ID-PLACEHOLDER&amp;client_data=CLIENT-DATA-PLACEHOLDER" method="post">
+                    <div class="form-group">
+                        <label for="username" class="pf-c-form__label pf-c-form__label-text">Gebruikersnaam of e-mailadres</label>
+
+                        <input tabindex="1" id="username" class="pf-c-form-control" name="username" value=""  type="text" autofocus autocomplete="off"
+                               aria-invalid=""
+                        />
+
+
+                    </div>
+
+                <div class="form-group">
+                    <label for="password" class="pf-c-form__label pf-c-form__label-text">Wachtwoord</label>
+
+                    <input tabindex="2" id="password" class="pf-c-form-control" name="password" type="password" autocomplete="off"
+                           aria-invalid=""
+                    />
+
+
+                </div>
+
+                <div class="form-group login-pf-settings">
+                    <div id="kc-form-options">
+
+                        <div class="checkbox demoCheckStyle" id="demoCheckDiv">
+                            <label>
+                                <input id="demoCheckbox" name="demoCheckbox" type="checkbox" onclick="demo(this)"> Demo
+                            </label>
+                        </div>
+
+                    </div>
+                    <div class="">
+                            <span><a tabindex="5" href="/realms/portal_nl/login-actions/reset-credentials?client_id=mijnista&amp;tab_id=TAB-ID-PLACEHOLDER&amp;client_data=CLIENT-DATA-PLACEHOLDER">Wachtwoord vergeten?</a></span>
+                    </div>
+
+                </div>
+
+                <div id="kc-form-buttons" class="form-group">
+                  <input type="hidden" id="id-hidden-input" name="credentialId" />
+                  <input tabindex="4" class="pf-c-button pf-m-primary pf-m-block btn-lg" name="login" id="kc-login" type="submit" value="Inloggen"/>
+                </div>
+
+
+            </form>
+        </div>
+
+    </div>
+
+
+
+                    <br />
+                    <a href="#" id="goBackLink">Terug naar de startpagina</a>
+                    <br />
+
+                    <!--
+            <div id="kc-social-providers" class="kc-social-section kc-social-gray">
+                <hr/>
+                <h4>Of login met</h4>
+
+                <ul class="pf-c-login__main-footer-links kc-social-links ">
+                        <a id="social-ista-internal" class="pf-c-button pf-m-control pf-m-block kc-social-item kc-social-gray "
+                                type="button" href="/realms/portal_nl/broker/ista-internal/login?client_id=mijnista&amp;tab_id=TAB-ID-PLACEHOLDER&amp;client_data=CLIENT-DATA-PLACEHOLDER&amp;session_code=SESSION-CODE-PLACEHOLDER">
+                                <span class="kc-social-provider-name">ista-internal</span>
+                        </a>
+                </ul>
+            </div>
+
+                    -->
+
+
+                </div>
+            </div>
+        </div>
+        <br /><br /><br /><br />
+    </div>
+
+    <footer class="fixed-bottom bg-white">
+        <div class="footer-left float-left">
+            &copy; <a href="https://www.ista.com/nl" target="_blank">ista.nl</a>
+        </div>
+        <div class="footer-right float-right">
+            &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.ista.com/nl/privacy/" target="_blank">Privacy</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://securityheaders.com/?q=https%3A%2F%2Fmijn.ista.nl&followRedirects=on" target="_blank">Security</a> </span>
+        </div>
+    </footer>
+
+</body>
+</html>

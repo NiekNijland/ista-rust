@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta name="csrf-token" content="CSRF-TOKEN-PLACEHOLDER" />
+    <title>Instellingen</title>
+</head>
+<body id="page-top">
+    <input type="hidden" name="__twj_" id="__twj_" value="1" />
+    <input type="hidden" id="__ukey_" value="USER-KEY-PLACEHOLDER" />
+    <form action="/Settings/SetCulture" method="post">
+        <select id="selectedCulture" name="selectedCulture" class="form-select">
+            <option value="nl-NL" selected="selected">Nederlands (Nederland) (nl-NL)</option>
+            <option value="en-US">English (United States) (en-US)</option>
+            <option value="fr-FR">fran&#xE7;ais (France) (fr-FR)</option>
+        </select>
+        <input type="hidden" name="ista_NL_TP_AF" value="ANTIFORGERY-PLACEHOLDER" />
+    </form>
+    <input class="form-check-input" type="checkbox" role="switch" id="trustedDeviceToggle" aria-checked="false">
+</body>
+</html>
